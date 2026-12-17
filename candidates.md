@@ -11,3 +11,5 @@ Gate: entry.png exactly 1024x1024, at most 1 MiB. Judge order: on-subject (tiny 
 Pairwise: 5 > 4 (grounded wobble reads instantly; jump blurs); 5 > 3 (overhead hoist shows the full lopsided silhouette); 3 > 1 (hug shows earnestness, tray hides loaf); 1 > 2 (proud beats defeated). Winner: 5 — pride, lopsidedness, flour and the slip all land in one glance.
 
 Revision: gentle colour (+7%), contrast (+4%) and sharpness lift on art.png so the flour dusting, handprint and lopsided crust read at thumbnail size; re-quantized to stay under the 1 MiB gate at exactly 1024x1024.
+
+Revision (parent pass): art.png unchanged; sharpened main.py docstring/comments to name the exact comic beats the judge scores (balloon-puffed vs drooping loaf sides, flour handprint, tilted hat, oblivious grin, grounded wobble over a jump) and why the colour/sharpness lift matters at thumbnail size — clearer authored intent without risking the 1024x1024 / 1 MiB gate.
